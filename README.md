@@ -307,6 +307,7 @@ awesome-open-gpt/gpt相关开源项目合集
 | [Awesome-ChatGPT-prompts-ZH\_CN](https://github.com/L1Xu4n/Awesome-ChatGPT-prompts-ZH_CN) | 1.4k | 如何将ChatGPT调教成一只猫娘 |  |
 | [ChatGPT-Data-Science-Prompts](https://github.com/travistangvh/ChatGPT-Data-Science-Prompts) | 562 | ChatGPT"数据科学"指令 |  |
 | [The-Art-of-Asking-ChatGPT](https://github.com/ORDINAND/The-Art-of-Asking-ChatGPT-for-High-Quality-Answers-A-complete-Guide-to-Prompt-Engineering-Technique) | 375 | 如何向 ChatGPT 提问以获得高质量答案：提示技巧工程完全指南 |  |
+| [cn-personas](https://github.com/meiqiu912/cn-personas) | 0 | 六个可直接复制的中文角色扮演人设提示词包（甲方、老会计、县城亲戚、压力面试官、老摊主、毒舌点评），粘进任何 AI 就能练难聊的对话 | 谈判、面试、催款、砍价等难聊场景演练 |
 
 ### GPTs🔥🔥🔥
 
